@@ -1,6 +1,6 @@
 ## Hi there! 👋 It's Son.
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 I am a final-year university student with a strong interest in Data Analytics and Business Intelligence.
 
