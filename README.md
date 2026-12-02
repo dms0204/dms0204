@@ -15,6 +15,6 @@ I believe that data is more than just numbers — it tells stories, reveals hidd
 - **BI & Data Visualization:** Power BI, Tableau, Excel
 - **Data Analytics Techniques:** Data Cleaning, EDA, Statistical Analysis, KPI Analysis, Dashboard Development
 
-How to reach me
+## How to reach me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dinhminhson2005@gmail.com)
