@@ -6,7 +6,7 @@ I am a final-year university student with a strong interest in Data Analytics an
 
 I am passionate about working with data, uncovering meaningful insights, and applying analytical approaches to understand business problems and support data-driven decision-making.
 
-I believe that data is more than just numbers — it tells stories, reveals hidden opportunities, and drives better business decisions.
+I believe that data is more than just numbers - it tells stories, reveals hidden opportunities, and drives better business decisions.
 
 ## 🛠️ Technical Skills
 <br>
